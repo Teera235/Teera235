@@ -35,11 +35,20 @@ Satellite and AI platform that tells small scale fishers in the Gulf of Thailand
 **[TIDAS: tsunami detection payload for a 6U CubeSat](https://github.com/Teera235/TIDAS-SchoolSat)**  
 Winner of the 3rd GISTDA School Satellite Competition (2026). The payload looks for tsunami signals in GNSS ionosphere data and runs a compressed LSTM-CNN model on an STM32H7. Now being developed with GISTDA engineers toward a real flight payload.
 
+**[Teerathap-SR: multi temporal super resolution for Sentinel-2](https://github.com/Teera235/Teerathap-SR)**  
+A diffusion model that sharpens Sentinel-2 from 10 m to 2.5 m using several revisits at once, so detail that persists across looks is kept and detail that does not is dropped. Research in progress: 30.44 dB PSNR on 270 held out tiles so far.
+
 **[Rooftop solar for Thailand](https://github.com/Teera235/toothless_solar)**  
 Solar size, output and payback for any of 107 million building footprints, from Google Open Buildings, BigQuery GIS and pvlib.
 
 **[CubeSat LoRa telemetry](https://github.com/Teera235/CubeSat-LoRa-transmitter-)**  
 IMU telemetry from a Pico 2 W over 433 MHz LoRa to a live 3D ground screen.
+
+**[Kibo Robot Programming Challenge (6th)](https://github.com/Teera235/The-6th-Kibo-Robot-Programming-Challenge)**  
+Code that flies NASA's Astrobee robot inside the ISS Kibo module: patrol four areas, recognise items with OpenCV and YOLOv8, then find the target and return to it.
+
+**[LumiGreen](https://github.com/Teera235/lumigreen)**  
+A daylight pipe built from used cans and recycled PET, with ESP32 LEDs under PID control that hold a room at 500 lux, plus a live Next.js dashboard.
 
 **SST gap-filling research**  
 How cloud mask shape and persistence affect DINEOF reconstruction of sea surface temperature. Presented at CACS 2026.
