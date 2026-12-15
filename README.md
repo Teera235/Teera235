@@ -84,7 +84,7 @@ How cloud mask shape and persistence affect DINEOF reconstruction of sea surface
   <img src="docs/images/loop.gif" alt="Closed Loop: decide, build, users, measure, and a step response settling on its target" width="100%">
 </p>
 
-I write on [Medium](https://medium.com/@teerathap) about satellite data, geospatial AI and building products. **Closed Loop** is a series on what control engineering teaches about running product and engineering work: [#1 Product development is a feedback loop](https://medium.com/@teerathap/closed-loop-1-product-development-is-a-feedback-loop-f1050d8a7802), [#2 Too much gain](https://medium.com/@teerathap/closed-loop-2-too-much-gain-528a13d03932), [#3 Feedforward](https://medium.com/@teerathap/closed-loop-3-feedforward-a296121f5866).
+I write on [Medium](https://medium.com/@teerathap) about satellite data, geospatial AI and building products. **Closed Loop** is a series on what control engineering teaches about running product and engineering work: [#1 Product development is a feedback loop](https://medium.com/@teerathap/closed-loop-1-product-development-is-a-feedback-loop-f1050d8a7802), [#2 Too much gain](https://medium.com/@teerathap/closed-loop-2-too-much-gain-528a13d03932), [#3 Feedforward](https://medium.com/@teerathap/closed-loop-3-feedforward-a296121f5866), [#4 Integrator windup](https://medium.com/@teerathap/closed-loop-4-integrator-windup-a67fc4019ad5).
 
 ### Tools
 
